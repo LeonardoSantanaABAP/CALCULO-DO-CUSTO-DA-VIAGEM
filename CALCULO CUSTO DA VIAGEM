@@ -1,0 +1,15 @@
+REPORT zcusto_de_viagem.
+
+DATA: vl_total  TYPE p DECIMALS 2,
+      v_litros  TYPE p DECIMALS 2.
+
+PARAMETERS:
+  v_dist    TYPE p DECIMALS 2,
+  v_clitro  TYPE p DECIMALS 2,
+  v_kml     TYPE p DECIMALS 2.
+
+v_litros = v_dist / v_kml.       " Quantidade de combustível gasto
+vl_total = v_litros * v_clitro.  " Valor total gasto
+
+WRITE: / 'Quantidade de combustível gasto foi de:', v_litros,
+       / 'Valor gasto com combustível é de:', vl_total.
